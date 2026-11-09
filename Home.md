@@ -20,7 +20,7 @@ Welcome to the Test33 wiki!
 
 !\[Purva] (images/SF.png)
 
-
+<img width ="237" height = "223" alt= "Purva" src="/images/SF.png">
 
 
 
