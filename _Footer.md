@@ -1,1 +1,1 @@
-`&copy;2026 V.I || All rights reserved`
+`©2026 V.I || All rights reserved`
