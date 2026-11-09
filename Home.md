@@ -18,6 +18,8 @@ Welcome to the Test33 wiki!
 
 
 
+!\[Първа снимка] (C:\\Users\\km\\Desktop\\22372111\\images.jfif)
+
 
 
 
