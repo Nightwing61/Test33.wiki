@@ -1,6 +1,6 @@
 Welcome to the Test33 wiki!
 
-
+![Purva] (images/SF.png)
 
 <H1> Calculator Functions </H1>
 
@@ -18,7 +18,6 @@ Welcome to the Test33 wiki!
 
 
 <br></br>
-![Purva] (images/SF.png)
 
 <img width ="237" height = "223" alt= "Purva" src="/images/SF.png">
 
