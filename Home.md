@@ -1,6 +1,6 @@
 Welcome to the Test33 wiki!
 
-![Purva] (https://github.com/user-attachments/assets/058f3092-dcb2-453f-81dc-e3f1b3a6cf3e)
+
 
 <H1> Calculator Functions </H1>
 
@@ -20,7 +20,7 @@ Welcome to the Test33 wiki!
 
 <br></br>
 
-<img width ="237" height = "223" alt= "Purva" src="/images/SF.png">
+
 
 [Klikni tuka](https://www.youtube.com/watch?v=CezgTNwk1-s&list=PLm24Teuk0OxEfd8Pb-THn1jG7_61ZQuHw)
 |Nomer|Ime|Prez ime|Familia|Fak. Nomer|
