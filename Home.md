@@ -1,6 +1,6 @@
 Welcome to the Test33 wiki!
 
-!\[Purva] (images/SF.png)
+
 
 <H1> Calculator Functions </H1>
 
@@ -18,7 +18,7 @@ Welcome to the Test33 wiki!
 
 
 
-
+!\[Purva] (images/SF.png)
 
 
 
