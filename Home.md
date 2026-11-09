@@ -6,7 +6,7 @@ Welcome to the Test33 wiki!
 
 <H2> Basic Functions </H2>
 
-<img width="500" height="500" alt="SF" src="https://github.com/user-attachments/assets/058f3092-dcb2-453f-81dc-e3f1b3a6cf3e" />
+<img width="300" height="500" alt="SF" src="https://github.com/user-attachments/assets/058f3092-dcb2-453f-81dc-e3f1b3a6cf3e" />
 
 
 <b> This text is bold </b>
